@@ -15,7 +15,10 @@ if TYPE_CHECKING:  # pragma: no cover
     from pipen.job import Job
 
 
-def _get_lang(langpath: str | List[str]):
+def _get_lang(langpath: str | List[str] | None):
+    if langpath is None:  # pragma: no cover
+        return "bash"
+
     if isinstance(langpath, list):
         langpath = langpath[0]
 
@@ -76,7 +79,6 @@ class PipenRuninfoPlugin:
         )
         if not runinfo_lang:
             langpath = proc.lang
-            assert langpath is not None
             runinfo_lang = _get_lang(langpath)
 
         if proc.script is None:  # pragma: no cover
