@@ -1,0 +1,85 @@
+{
+ "repo": "pipen-runinfo",
+ "suite": {
+  "rc": 0,
+  "wall_s": 0.49,
+  "tail": ".........                                                                [100%]\n============================= slowest 5 durations ==============================\n0.07s call     tests/property/test_session_info_properties.py::test_python_future_import_docstring_roundtrip\n0.03s call     tests/property/test_session_info_properties.py::test_python_injection_dedents_indented_scripts\n0.02s call     tests/property/test_runinfo_plugin.py::test_proc_without_script_is_tolerated\n0.02s call     tests/property/test_session_info_properties.py::test_r_session_write_errors_do_not_mask_failures\n0.01s call     tests/property/test_session_info_properties.py::test_session_version_propagates_to_all_injected_languages\n9 passed in 0.34s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/property/test_runinfo_plugin.py::test_get_lang_and_plugin_tolerate_none_lang",
+   "pre_fix_commit": "746f7c86ed42a4480e056e4ce6181582b42b3a21",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.5,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_runinfo_plugin.py::test_get_lang_and_plugin_tolerate_none_lang\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.23s"
+  },
+  {
+   "nodeid": "tests/property/test_runinfo_plugin.py::test_proc_without_script_is_tolerated",
+   "pre_fix_commit": "48763443eae098d19778e8a2f145053234cce840",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "=========================== short test summary info ============================\nERROR tests/property/test_runinfo_plugin.py - AttributeError: type object 'Jo...\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.15s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_python_future_import_docstring_roundtrip",
+   "pre_fix_commit": "a48d44254e39b76d6f421aac256fce1f861f50fe",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.6,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_session_info_properties.py::test_python_future_import_docstring_roundtrip\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.47s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_python_injection_dedents_indented_scripts",
+   "pre_fix_commit": "127aa1734fb11ee176604bf99391a3f6ded1479e",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.2,
+   "tail": "=========================== short test summary info ============================\nERROR tests/property/test_session_info_properties.py\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.09s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_session_version_propagates_to_all_injected_languages",
+   "pre_fix_commit": "19fd4124761f1c598162d4e69f8b98c5aa669dce",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.2,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_session_info_properties.py::test_session_version_propagates_to_all_injected_languages\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.98s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_r_session_fallback_guard_handles_na_and_empty",
+   "pre_fix_commit": "d2a3535c86d9c7df49272c25aa3d3c004549045a",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.3,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_session_info_properties.py::test_r_session_fallback_guard_handles_na_and_empty\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.15s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_r_session_write_errors_do_not_mask_failures",
+   "pre_fix_commit": "1608b283aea1532753266073358196d52df84816",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.3,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_session_info_properties.py::test_r_session_write_errors_do_not_mask_failures\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 1.11s"
+  },
+  {
+   "nodeid": "tests/property/test_session_info_properties.py::test_python_session_info_snapshots_sys_modules",
+   "pre_fix_commit": "9fa5cbfc7a65b740d04fbf86cbc77b9bf7710814",
+   "outcome": "error_pre_fix",
+   "rc": 4,
+   "wall_s": 0.3,
+   "tail": "=========================== short test summary info ============================\nERROR tests/property/test_session_info_properties.py - AttributeError: type o...\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 error in 0.14s"
+  },
+  {
+   "nodeid": "tests/property/test_examples.py::test_example_script_naming_and_syntax",
+   "pre_fix_commit": "2ed9cabeb13f07381fbe53d5404a6f18480e35c3",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 0.2,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_examples.py::test_example_script_naming_and_syntax\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.07s"
+  }
+ ],
+ "errors": []
+}

@@ -51,6 +51,7 @@ strict_optional = false
 [dependency-groups]
 dev = [
     "flake8>=7.3.0",
+    "hypothesis>=6.141.1",
 ]
 
 [tool.uv]
